@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bd5dcac1-fdb2-4953-8e63-849150cfa681" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Gestion de Stock/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IdeaProjects/.idea/IdeaProjects.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProgrammationDynamiqueReflexion/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/src/main/java/com/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Spring IOC/src/test/java/com/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP3/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP4/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../TP5/src/test/java/org/example/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "meriemLachkar"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/meriemLachkar/Hibernate-JPA-TP2.git",
+    "accountId": "a816e5f5-9f49-431c-888f-7d2026ccde58"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3E7gpS0tKfVzzs2BoY1QR8wYWp0" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Presentation2.executor": "Run",
+    "JUnit.OcpSelectionTest.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bd5dcac1-fdb2-4953-8e63-849150cfa681" name="Changes" comment="" />
+      <created>1779535204826</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779535204826</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
